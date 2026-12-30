@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 56">
+    <defs>
+        <style>
+            .cls-1 {
+                fill: none;
+                stroke: #787855;
+            }
+        </style>
+    </defs>
+    <title>sparkle-frame-picture</title>
+    <g id="Calque_2" data-name="Calque 2">
+        <g id="Calque_3" data-name="Calque 3">
+            <g id="star-frame-picture">
+                <path class="cls-1" d="M31.11,28C25,28,20,20.29,20,10.77" />
+                <path class="cls-1" d="M20,10.77C20,20.29,15,28,8.89,28" />
+                <path class="cls-1" d="M20,45.23C20,35.71,25,28,31.11,28" />
+                <path class="cls-1" d="M8.89,28C15,28,20,35.71,20,45.23" />
+                <line class="cls-1" x1="31.11" y1="28" x2="40" y2="28" />
+                <line class="cls-1" y1="28" x2="8.89" y2="28" />
+                <line class="cls-1" x1="10" y1="17.23" x2="16.67" y2="23.69" />
+                <line class="cls-1" x1="20" x2="20" y2="10.77" />
+                <line class="cls-1" x1="20" y1="45.23" x2="20" y2="56" />
+                <line class="cls-1" x1="30" y1="38.77" x2="23.33" y2="32.31" />
+                <line class="cls-1" x1="10" y1="38.77" x2="16.67" y2="32.31" />
+                <line class="cls-1" x1="30" y1="17.23" x2="23.33" y2="23.69" />
+            </g>
+        </g>
+    </g>
+</svg>

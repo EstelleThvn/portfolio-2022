@@ -1,0 +1,15 @@
+<svg id="star-frame-picture-fill" xmlns="http://www.w3.org/2000/svg" width="40" height="56" viewBox="0 0 40 56">
+  <path id="fill-bg" d="M20,11.911C20,21.864,26.8,28.1,30.045,28.1,26.438,28.1,20,34.338,20,42.777,20,37.239,15.833,28.1,9.749,28.1,14.642,28.1,20,20.652,20,11.911Z" fill="#787855"/>
+  <path id="Tracé_1" data-name="Tracé 1" d="M31.11,28C25,28,20,20.29,20,10.77" fill="none" stroke="#787855" stroke-width="1"/>
+  <path id="Tracé_2" data-name="Tracé 2" d="M20,10.77C20,20.29,15,28,8.89,28" fill="none" stroke="#787855" stroke-width="1"/>
+  <path id="Tracé_3" data-name="Tracé 3" d="M20,45.23C20,35.71,25,28,31.11,28" fill="none" stroke="#787855" stroke-width="1"/>
+  <path id="Tracé_4" data-name="Tracé 4" d="M8.89,28C15,28,20,35.71,20,45.23" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_1" data-name="Ligne 1" x2="8.89" transform="translate(31.11 28)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_2" data-name="Ligne 2" x2="8.89" transform="translate(0 28)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_3" data-name="Ligne 3" x2="6.67" y2="6.46" transform="translate(10 17.23)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_4" data-name="Ligne 4" y2="10.77" transform="translate(20)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_5" data-name="Ligne 5" y2="10.77" transform="translate(20 45.23)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_6" data-name="Ligne 6" x1="6.67" y1="6.46" transform="translate(23.33 32.31)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_7" data-name="Ligne 7" y1="6.46" x2="6.67" transform="translate(10 32.31)" fill="none" stroke="#787855" stroke-width="1"/>
+  <line id="Ligne_8" data-name="Ligne 8" x1="6.67" y2="6.46" transform="translate(23.33 17.23)" fill="none" stroke="#787855" stroke-width="1"/>
+</svg>

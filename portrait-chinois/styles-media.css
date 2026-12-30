@@ -1,0 +1,51 @@
+@media (max-width:800px) , (max-height:600px) {
+    .hg, .bg, .hd, .bd {
+        display: none;
+    }
+    
+    .parent-parent-menu {
+        display: none;
+    }
+    
+    .neptune, .lyre, .abzu, .etoile, .walle, .fondcombe, .coraline {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+    }
+    
+    .image {
+    width: 100%;
+    max-height: 60vh;
+    -webkit-box-flex: none;
+    -ms-flex-positive: none;
+    flex-grow: none;
+    }
+    
+    .texte {
+    width: 100%;
+        -webkit-box-flex: none;
+        -ms-flex-positive: none;
+        flex-grow: none;
+    }
+    
+    .lyre .split-gauche, .etoile .split-gauche, .fondcombe .split-gauche {
+        -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+        order: 2;
+    }
+    
+    .sije, h1, .explication {
+        padding: 1%;
+        text-align: center;
+        position: relative;
+        margin: 20px;
+    }
+    
+    h1 {
+        font-size: 3.2rem;
+    }
+}

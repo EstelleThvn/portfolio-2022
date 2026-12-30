@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50.707" height="17.414" viewBox="0 0 50.707 17.414">
+  <g id="arrow-btn" transform="translate(0 1.522)" opacity="0.86">
+    <line id="Ligne_33" data-name="Ligne 33" x1="50" transform="translate(0 7.185)" fill="none" stroke="#eeeaea" stroke-width="1"/>
+    <line id="Ligne_34" data-name="Ligne 34" x2="8" y2="8" transform="translate(42 -0.815)" fill="none" stroke="#eeeaea" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_35" data-name="Ligne 35" y1="8" x2="8" transform="translate(42 7.185)" fill="none" stroke="#eeeaea" stroke-linecap="square" stroke-width="1"/>
+  </g>
+</svg>

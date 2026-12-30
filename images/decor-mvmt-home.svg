@@ -1,0 +1,54 @@
+<?xml-stylesheet type="text/css" href="../styles/svgHomeDecor.css" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1268.47 854">
+    <defs>
+        <style>
+            .cls-1,
+            .cls-3,
+            .cls-5 {
+                fill: none;
+            }
+
+            .cls-2 {
+                opacity: 0.4;
+            }
+
+            .cls-3,
+            .cls-5 {
+                stroke: #fff;
+                stroke-linecap: round;
+            }
+
+            .cls-3 {
+                stroke-width: 3px;
+                stroke-dasharray: 0 16;
+            }
+
+            .cls-4 {
+                clip-path: url(#clip-path);
+            }
+        </style>
+        <clipPath id="clip-path">
+            <polygon class="cls-1"
+                points="645.13 14.6 571.13 5.6 194.84 159.35 210.13 689.6 545.13 848.6 651.13 835.6 645.13 14.6" />
+        </clipPath>
+    </defs>
+    <title>Fichier 5</title>
+    <g id="Calque_2" data-name="Calque 2">
+        <g id="Calque_2-2" data-name="Calque 2">
+            <g id="decor_parallax_or_mvmt_2" data-name="decor parallax or mvmt 2" class="cls-2">
+                <circle id="ext-circle" class="cls-3" cx="575.18" cy="427" r="425.5" />
+                <g id="clipped-circle">
+                    <g class="cls-4">
+                        <g id="Groupe_de_masques_23" data-name="Groupe de masques 23">
+                            <ellipse class="cls-3" cx="697.68" cy="427" rx="425" ry="425.5" />
+                        </g>
+                    </g>
+                </g>
+                <path id="big-ellipse" class="cls-5"
+                    d="M928.35,150.52c155.44-85.33,302.54-111.32,333.74-57.27,32.45,56.2-72.69,177.65-234.83,271.26q-3.93,2.26-7.87,4.49" />
+                <path id="small-ellipse" class="cls-5"
+                    d="M218.7,697C115.19,739.37,28.08,745.78,5.83,707.24-17.62,666.63,38.18,588.6,135.74,517" />
+            </g>
+        </g>
+    </g>
+</svg>

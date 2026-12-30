@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="61" height="215" viewBox="0 0 61 215">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_94" data-name="Rectangle 94" width="61" height="215" transform="translate(1700 413)" fill="none" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="work-detail-deco-rotation" transform="translate(-1700 -413)" clip-path="url(#clip-path)">
+    <path id="Tracé_115" data-name="Tracé 115" d="M-6-5.214,14,14.848V45L-6,25.229Z" transform="translate(1705 418.5)" fill="#eeeaea" opacity="0.12"/>
+    <path id="Tracé_116" data-name="Tracé 116" d="M14,1.786-5,19.848V51L14,31.229Z" transform="translate(1705 575.5)" fill="#eeeaea" opacity="0.12"/>
+    <line id="Ligne_80" data-name="Ligne 80" x2="67.47" transform="translate(1692.441 520.281)" fill="none" stroke="#787855" stroke-width="1"/>
+    <line id="Ligne_81" data-name="Ligne 81" y1="23" x2="23" transform="translate(1695.5 597.5)" fill="none" stroke="#787855" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_82" data-name="Ligne 82" x2="23" y2="23" transform="translate(1695.5 419.5)" fill="none" stroke="#787855" stroke-linecap="square" stroke-width="1"/>
+    <g id="Rectangle_95" data-name="Rectangle 95" transform="translate(1700.184 460.059) rotate(45)" fill="none" stroke="#787855" stroke-width="1">
+      <rect width="85.167" height="85.167" stroke="none"/>
+      <rect x="0.5" y="0.5" width="84.167" height="84.167" fill="none"/>
+    </g>
+    <g id="Rectangle_96" data-name="Rectangle 96" transform="translate(1680.275 460.059) rotate(45)" fill="none" stroke="#787855" stroke-width="1">
+      <rect width="85.167" height="85.167" stroke="none"/>
+      <rect x="0.5" y="0.5" width="84.167" height="84.167" fill="none"/>
+    </g>
+    <g id="Groupe_133" data-name="Groupe 133" transform="translate(1646.964 361.561)">
+      <line id="Ligne_24" data-name="Ligne 24" y2="174" transform="translate(72.036 71.439)" fill="none" stroke="#787855" stroke-linecap="round" stroke-width="1"/>
+      <line id="Ligne_25" data-name="Ligne 25" x1="72" y1="71" transform="translate(0.036 0.439)" fill="none" stroke="#787855" stroke-linecap="round" stroke-width="1"/>
+      <line id="Ligne_26" data-name="Ligne 26" y1="72" x2="72" transform="translate(0.036 245.439)" fill="none" stroke="#787855" stroke-linecap="round" stroke-width="1"/>
+    </g>
+    <line id="Ligne_83" data-name="Ligne 83" y1="23" x2="23" transform="translate(1695.5 587.5)" fill="none" stroke="#787855" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_84" data-name="Ligne 84" x2="23" y2="23" transform="translate(1695.5 429.5)" fill="none" stroke="#787855" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_85" data-name="Ligne 85" y1="23" x2="23" transform="translate(1695.5 577.5)" fill="none" stroke="#787855" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_86" data-name="Ligne 86" x2="23" y2="23" transform="translate(1695.5 439.5)" fill="none" stroke="#787855" stroke-linecap="square" stroke-width="1"/>
+  </g>
+</svg>

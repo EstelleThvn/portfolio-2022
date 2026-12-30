@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12.08 12.08">
+    <defs>
+        <style>
+            svg * {
+                transform-box: fill-box;
+                z-index: -2;
+            }
+            .spark,
+            .spark-full {
+                fill: #787855;
+            }
+
+            .spark-full {
+                opacity: 0;
+                -webkit-transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                -moz-transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                -o-transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+            }
+            .activated.spark-full {
+                -webkit-transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                -moz-transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                -o-transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                transition: 0.4s cubic-bezier(.49,.05,.11,.96);
+                opacity: 1;
+            }
+        </style>
+    </defs>
+    <title>work-btn</title>
+    <g id="Calque_2" data-name="Calque 2">
+        <g id="Calque_2-2" data-name="Calque 2">
+            <g id="work-btn">
+                <path id="work-button" class="spark"
+                    d="M12.08,5.46A6,6,0,0,1,6.6,0h-1A6,6,0,0,1,0,5.46v1a6,6,0,0,1,5.55,5.58h1a6,6,0,0,1,5.48-5.57Zm-6,4.47A7,7,0,0,0,2.15,6,7,7,0,0,0,6.09,2,6.9,6.9,0,0,0,10,6,7.08,7.08,0,0,0,6.08,9.93Z" />
+                <path id="work-button-2" data-name="work-button" class="spark-full"
+                    d="M12.08,5.46A6,6,0,0,1,6.6,0h-1A6,6,0,0,1,0,5.46v1a6,6,0,0,1,5.55,5.58h1a6,6,0,0,1,5.48-5.57Z" />
+            </g>
+        </g>
+    </g>
+</svg>

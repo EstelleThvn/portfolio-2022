@@ -1,0 +1,796 @@
+::-webkit-scrollbar {
+    width: 10px;
+    background-color: rgb(250,250,255);
+}
+ 
+::-webkit-scrollbar-track {
+    background-color: rgb(250,250,255);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: rgba(20,20,40,0.75);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    border-radius: 10px;
+    background: rgba(20,20,40,0.8);
+    width: 12px;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+.accueil {
+    background-color: rgb(20, 20, 40);
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.cercle1 {
+    width: 7vw;
+    position: absolute;
+    z-index: 4;
+    left: 54.5vw;
+    top: 45vh;
+    -webkit-animation: rotation-droite 60s linear infinite;
+    animation: rotation-droite 60s linear infinite;
+}
+
+.cercle2 {
+    width: 2.5vw;
+    position: absolute;
+    z-index: 4;
+    left: 66vw;
+    top: 28.5vh;
+    -webkit-animation: rotation-gauche 40s linear infinite;
+    animation: rotation-gauche 40s linear infinite;
+}
+
+.cercle3 {
+    width: 3.5vw;
+    position: absolute;
+    z-index: 4;
+    left: 35.4vw;
+    top: 17.5vh;
+    -webkit-animation: rotation-droite 30s linear infinite;
+    animation: rotation-droite 30s linear infinite;
+}
+
+.cercle4 {
+    width: 5vw;
+    position: absolute;
+    z-index: 4;
+    left: 39vw;
+    top: 43.5vh;
+    -webkit-animation: rotation-gauche 50s linear infinite;
+    animation: rotation-gauche 50s linear infinite;
+}
+
+.cercle5 {
+    width: 3vw;
+    position: absolute;
+    z-index: 4;
+    left: 58.55vw;
+    top: 32.4vh;
+    -webkit-animation: rotation-gauche 50s linear infinite;
+    animation: rotation-gauche 50s linear infinite;
+}
+
+.cercle6 {
+    width: 2vw;
+    position: absolute;
+    z-index: 4;
+    left: 32.2vw;
+    top: 37vh;
+    -webkit-animation: rotation-gauche 50s linear infinite;
+    animation: rotation-gauche 50s linear infinite;
+}
+
+@-webkit-keyframes rotation-droite {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotation-droite {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+@-webkit-keyframes rotation-gauche {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(-360deg);
+        transform: rotate(-360deg);
+    }
+}
+
+@keyframes rotation-gauche {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(-360deg);
+        transform: rotate(-360deg);
+    }
+}
+
+.star1 {
+    width: 1.5vw;
+    position: absolute;
+    z-index: 4;
+    left: 25vw;
+    top: 10vh;
+    -webkit-animation: scintillement 2.3s ease-in-out infinite;
+    animation: scintillement 2.3s ease-in-out infinite;
+}
+
+.star2 {
+    width: 1.4vw;
+    position: absolute;
+    z-index: 4;
+    left: 5vw;
+    top: 75vh;
+    -webkit-animation: scintillement 2.5s ease-in-out infinite;
+    animation: scintillement 2.5s ease-in-out infinite;
+}
+
+.star3 {
+    width: 1.5vw;
+    position: absolute;
+    z-index: 4;
+    left: 73vw;
+    top: 86vh;
+    -webkit-animation: scintillement 2.05s ease-in-out infinite;
+    animation: scintillement 2.05s ease-in-out infinite;
+}
+
+.star4 {
+    width: 1.3vw;
+    position: absolute;
+    z-index: 4;
+    left: 86vw;
+    top: 40vh;
+    -webkit-animation: scintillement 2.25s ease-in-out infinite;
+    animation: scintillement 2.25s ease-in-out infinite;
+}
+
+.star5 {
+    width: 1.35vw;
+    position: absolute;
+    z-index: 4;
+    left: 7vw;
+    top: 19vh;
+    -webkit-animation: scintillement 1.9s ease-in-out infinite;
+    animation: scintillement 1.9s ease-in-out infinite;
+}
+
+.star6 {
+    width: 1.4vw;
+    position: absolute;
+    z-index: 4;
+    left: 35vw;
+    top: 64vh;
+    -webkit-animation: scintillement 2.4s ease-in-out infinite;
+    animation: scintillement 2.4s ease-in-out infinite;
+}
+
+.star7 {
+    width: 1.3vw;
+    position: absolute;
+    z-index: 4;
+    left: 75vw;
+    top: 15vh;
+    -webkit-animation: scintillement 2.15s ease-in-out infinite;
+    animation: scintillement 2.15s ease-in-out infinite;
+}
+
+.star8 {
+    width: 1.55vw;
+    position: absolute;
+    z-index: 4;
+    left: 92vw;
+    top: 75vh;
+    -webkit-animation: scintillement 2.45s ease-in-out infinite;
+    animation: scintillement 2.45s ease-in-out infinite;
+}
+
+@-webkit-keyframes scintillement {
+    0% {
+        opacity: .35;
+    }
+
+    45% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: .35;
+    }
+
+    100% {
+        opacity: .2;
+    }
+}
+
+@keyframes scintillement {
+    0% {
+        opacity: .35;
+    }
+
+    45% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: .35;
+    }
+
+    100% {
+        opacity: .2;
+    }
+}
+
+.star9 {
+    width: 1.2vw;
+    position: absolute;
+    z-index: 4;
+    left: 20vw;
+    top: 50vh;
+}
+
+.star10 {
+    width: 1.2vw;
+    position: absolute;
+    z-index: 4;
+    left: 41vw;
+    top: 90vh;
+}
+
+.star11 {
+    width: 1.2vw;
+    position: absolute;
+    z-index: 4;
+    left: 91vw;
+    top: 8vh;
+}
+
+.star12 {
+    width: 1.2vw;
+    position: absolute;
+    z-index: 4;
+    left: 23vw;
+    top: 78vh;
+}
+
+.star13 {
+    width: 1.2vw;
+    position: absolute;
+    z-index: 4;
+    left: 68vw;
+    top: 60vh;
+}
+
+.star14 {
+    width: 1.2vw;
+    position: absolute;
+    z-index: 4;
+    left: 64vw;
+    top: 5vh;
+}
+
+.scroll {
+    width: 60px;
+    position: absolute;
+    z-index: 3;
+    left: 0;
+    right: 0;
+    margin: auto;
+    bottom: 2px;
+    padding: 25px;
+    -webkit-transition: 0.5s;
+    transition: 0.5s;
+    -webkit-animation: scroll 2s infinite;
+    animation: scroll 2s infinite;
+}
+
+@-webkit-keyframes scroll {
+    0% {
+        -webkit-transform: translate(0, 0);
+    }
+
+    30% {
+        -webkit-transform: translate(0px, 5px);
+    }
+
+    60% {
+        -webkit-transform: translate(0, 0);
+    }
+}
+
+@keyframes scroll {
+    0% {
+        -webkit-transform: translate(0, 0);
+    }
+
+    30% {
+        -webkit-transform: translate(0px, 5px);
+    }
+
+    60% {
+        -webkit-transform: translate(0, 0);
+    }
+}
+
+
+.scroll:hover {
+    opacity: 0.5;
+}
+
+.bg-fin {
+    background-color: rgb(20, 20, 40);
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.fin {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+}
+
+.fin-bouton {
+    position: absolute;
+    z-index: 2;
+    width: 7%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: 0;
+    bottom: 0;
+    -webkit-transition: 0.5s;
+    transition: 0.5s;
+    border-radius: 100%;
+    -webkit-animation: onde 3s infinite;
+    animation: onde 3s infinite;
+
+
+
+}
+
+@-webkit-keyframes onde {
+
+    0% {
+        -webkit-box-shadow: 0 0 0 0vh rgba(255, 255, 255, .0);
+        box-shadow: 0 0 0 0vh rgba(255, 255, 255, .0);
+        background-color: rgba(255, 255, 255, .0);
+    }
+
+    40% {
+        -webkit-box-shadow: 0 0 0 5vh rgba(255, 255, 255, .1);
+        box-shadow: 0 0 0 5vh rgba(255, 255, 255, .1);
+        background-color: rgba(255, 255, 255, .1);
+    }
+
+    80% {
+        -webkit-box-shadow: 0 0 0 5vh rgba(255, 255, 255, .0);
+        box-shadow: 0 0 0 5vh rgba(255, 255, 255, .0);
+        background-color: rgba(255, 255, 255, .0);
+    }
+}
+
+@keyframes onde {
+
+    0% {
+        -webkit-box-shadow: 0 0 0 0vh rgba(255, 255, 255, .0);
+        box-shadow: 0 0 0 0vh rgba(255, 255, 255, .0);
+        background-color: rgba(255, 255, 255, .0);
+    }
+
+    40% {
+        -webkit-box-shadow: 0 0 0 5vh rgba(255, 255, 255, .1);
+        box-shadow: 0 0 0 5vh rgba(255, 255, 255, .1);
+        background-color: rgba(255, 255, 255, .1);
+    }
+
+    80% {
+        -webkit-box-shadow: 0 0 0 5vh rgba(255, 255, 255, .0);
+        box-shadow: 0 0 0 5vh rgba(255, 255, 255, .0);
+        background-color: rgba(255, 255, 255, .0);
+    }
+}
+
+.fin-bouton:hover {
+    opacity: 0.5;
+}
+
+.neptune {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.neptune .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/neptune.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.neptune .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.n-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.hg {
+    left: 0;
+    top: 0;
+}
+
+.bg {
+    left: 0;
+    bottom: 0;
+    -webkit-transform: rotate(-90deg);
+    transform: rotate(-90deg);
+}
+
+.hd {
+    right: 0;
+    top: 0;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.bd {
+    right: 0;
+    bottom: 0;
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+
+.lyre {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.lyre .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/lyre.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.lyre .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.l-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.abzu {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.abzu .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/abzu.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.abzu .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.a-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.etoile {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.etoile .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/etoiles-filantes.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.etoile .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.e-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.walle {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.walle .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/wall-e.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.walle .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.w-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.fondcombe {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.fondcombe .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/fondcombe.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.fondcombe .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.f-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.coraline {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.coraline .split-gauche {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background-image: url(images/coraline.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.coraline .split-droite {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    background: white;
+}
+
+.c-cadre {
+    width: 260px;
+    position: absolute;
+    z-index: 3;
+    padding: 10px;
+}
+
+.sije,
+.explication {
+    font-family: 'Lato', sans-serif;
+    color: rgb(20, 20, 40);
+}
+
+.sije {
+    font-weight: 700;
+    font-size: 1.8rem;
+    padding-top: 5%;
+}
+
+h1 {
+    font-family: 'Charm', cursive;
+    font-size: 4.2rem;
+    text-align: right;
+}
+
+.sije,
+h1,
+.explication {
+    padding-left: 10%;
+    padding-right: 10%;
+    line-height: 1.4;
+}
+
+.texte {
+    position: relative;
+}
+
+.explication {
+    padding-bottom: 20vh;
+    position: absolute;
+    bottom: 0;
+    font-size: 1.2rem;
+}
+
+.parent-parent-menu {
+    position: absolute;
+    z-index: 4;
+    height: 100vh;
+    left: 0;
+    right: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.parent-menu {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    margin: auto;
+    height: 75vh;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: space-evenly;
+    -ms-flex-pack: space-evenly;
+    justify-content: space-evenly;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.menu {
+    padding: 20px;
+    height: 40px;
+}
+
+.menu-normal:hover {
+    background-image: url(images/menu-button-hover.svg);
+    background-repeat: no-repeat;
+    background-size: 54px;
+    background-position: center;
+    height: 40px;
+}
+
+.titre1 {
+    color:rgb(15,14,95);
+}
+
+.titre2 {
+    color:rgb(78,89,224);
+}
+
+.titre3 {
+    color:rgb(255,153,65);
+}
+
+.titre4 {
+    color:rgb(255,100,153);
+}
+
+.titre5 {
+    color:rgb(166,132,219);
+}
+
+.titre6 {
+    color:rgb(34,125,139);
+}
+
+.titre7 {
+    color:rgb(255, 104, 101);
+}

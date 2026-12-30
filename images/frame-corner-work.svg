@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93.4" height="93.298" viewBox="0 0 93.4 93.298">
+  <g id="frame-corner-work" transform="translate(-6284.109 1372.167)">
+    <line id="Ligne_74" data-name="Ligne 74" x1="44" y2="44" transform="translate(6285.017 -1370.667)" fill="none" stroke="#eeeaea" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_75" data-name="Ligne 75" x1="48" transform="translate(6329.509 -1371.133)" fill="none" stroke="#eeeaea" stroke-width="1"/>
+    <line id="Ligne_79" data-name="Ligne 79" y2="48" transform="translate(6284.609 -1326.869)" fill="none" stroke="#eeeaea" stroke-width="1"/>
+    <line id="Ligne_76" data-name="Ligne 76" y2="46.806" transform="translate(6294.124 -1362.473)" fill="none" stroke="#eeeaea" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_77" data-name="Ligne 77" x2="45.957" transform="translate(6294.124 -1362.473)" fill="none" stroke="#eeeaea" stroke-linecap="square" stroke-width="1"/>
+    <line id="Ligne_78" data-name="Ligne 78" x2="12.766" y2="12.766" transform="translate(6294.762 -1362.473)" fill="none" stroke="#eeeaea" stroke-width="1"/>
+    <circle id="Ellipse_99" data-name="Ellipse 99" cx="1" cy="1" r="1" transform="translate(6284.517 -1370.167) rotate(-90)" fill="#eeeaea"/>
+    <circle id="Ellipse_100" data-name="Ellipse 100" cx="1" cy="1" r="1" transform="translate(6290.517 -1370.167) rotate(-90)" fill="#eeeaea"/>
+    <circle id="Ellipse_101" data-name="Ellipse 101" cx="1" cy="1" r="1" transform="translate(6284.517 -1364.167) rotate(-90)" fill="#eeeaea"/>
+    <circle id="Ellipse_102" data-name="Ellipse 102" cx="1" cy="1" r="1" transform="translate(6350.517 -1362.167) rotate(-90)" fill="#eeeaea"/>
+    <circle id="Ellipse_103" data-name="Ellipse 103" cx="1" cy="1" r="1" transform="translate(6292.517 -1304.167) rotate(-90)" fill="#eeeaea"/>
+  </g>
+</svg>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#181012" >
+    <link href="https://api.fontshare.com/css?f[]=boska@400,500&display=swap" rel="stylesheet">
+    <link href="https://use.typekit.net/bvy6hoo.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.png">
+    <!-- Meta tags -->
+    <meta name="title" content="Estelle Thouvenin • Portfolio">
+    <meta name="author" content="Estelle Thouvenin">
+    <!-- <meta name="description" content="Hey! I'm Estelle Thouvenin, and I am currently studying in IMAC to become a Creative Multimedia Engineer. See my projects in this portfolio"> -->
+    <meta name="description" content="Hey! Je suis Estelle Thouvenin, j'étudie actuellement à l'IMAC pour devenir ingénieure créative dans le multimédia. Retrouvez mes projets dans ce portfolio">
+    
+    <link rel="stylesheet" href="/styles/locomotive-scroll.css">
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/home-works.css">
+    <link rel="stylesheet" href="styles/about-me.css">
+    <link rel="stylesheet" href="styles/archives.css">
+    <link rel="stylesheet" href="styles/work-details.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    
+   
+
+    <title>Estelle Thouvenin · Portfolio</title>
+</head>
+<body>
+    <div class="loader-container" id="loader-container">
+        <div id="loader-info-container">
+            <div class="top">
+                <h3>Estelle</h3>
+                <div class="decor">
+                        <div class="progress-bar" id="progress-bar"></div>
+                        <img src="images/sparkle-load.svg" alt="">
+                </div>
+            </div>
+            <div class="bottom">
+                <div class="decor">
+                    <div class="circle"></div>
+                    <div class="bar"></div>
+                </div>
+                <h3>Thouvenin</h3>
+            </div>
+        </div>
+    </div>
+
+    <header class="menu top">
+        <div class="home-logo-lang-switch-ctn">
+            <div href="/" class="link menu-logo">
+                <img src="./images/logo.svg" alt="" class="home-icon">
+            </div>
+            <div class="language-switch-ctn">
+                <label class="ext-link"><input type="radio" name='langSwitch' value="en" id="en"/>En</label>
+                <label class="active ext-link"><input type="radio" name='langSwitch' value="fr" id="fr"/>Fr</label>
+            </div>
+        </div>
+        <div href="/works" class="link">
+            <div class="works-menu">
+                <h3 translate>Projets</h3>
+                <div class="works-choose-container">
+                    <object type="image/svg+xml" data="images/sparkle-works-menu.svg" class="works-choose-sparkle">
+                        <img src="./images/sparkle-works-menu.svg" alt="" class="works-choose-sparkle">
+                    </object>
+                    <div class="vertical-bar">
+                        <div href="/bullet-journal" class="link">
+                            <object type="image/svg+xml" data="images/work-button.svg" class="menu-btn-work">
+                                <img src="./images/work-button.svg" alt="" class="menu-btn-work">
+                            </object>
+                        </div>
+                        <div href="/hootbook" class="link">
+                            <object type="image/svg+xml" data="images/work-button.svg" class="menu-btn-work">
+                                <img src="./images/work-button.svg" alt="" class="menu-btn-work">
+                            </object>
+                        </div>
+                        <div href="/who-said-it" class="link">
+                            <object type="image/svg+xml" data="images/work-button.svg" class="menu-btn-work">
+                                <img src="./images/work-button.svg" alt="" class="menu-btn-work">
+                            </object>
+                        </div>
+                        <div href="/surrealist" class="link">
+                            <object type="image/svg+xml" data="images/work-button.svg" class="menu-btn-work">
+                                <img src="./images/work-button.svg" alt="" class="menu-btn-work">
+                            </object>
+                        </div>
+                        <div href="/pixelophonia" class="link">
+                            <object type="image/svg+xml" data="images/work-button.svg" class="menu-btn-work">
+                                <img src="./images/work-button.svg" alt="" class="menu-btn-work">
+                            </object>
+                        </div>
+                        <div href="/research" class="link">
+                            <object type="image/svg+xml" data="images/work-button.svg" class="menu-btn-work">
+                                <img src="./images/work-button.svg" alt="" class="menu-btn-work">
+                            </object>
+                        </div>
+                    </div>
+
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <footer class="menu bottom">
+        <div href="/about-me" class="link">
+            <div class="about-menu">
+                <h3 translate>À propos</h3>
+                <div class="underline-decor">
+                    <div class="circle"></div>
+                    <div class="horizontal-bar"></div>
+                    <img src="./images/sparkle-bottom-menu.svg" alt="" class="menu-bottom-sparkle">
+                </div>
+            </div>
+        </div>
+        <div href="/archives" class="link">
+            <div class="archives-menu">
+                <h3>Archives</h3>
+                <div class="underline-decor">
+                    <img src="./images/sparkle-bottom-menu.svg" alt="" class="menu-bottom-sparkle">
+                    <div class="horizontal-bar"></div>
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <section class="page-content" data-scroll-container>
+    </section>
+
+    <div class="cursor">
+        <div class="big-circle"></div>
+        <div class="small-circle"></div>
+    </div>
+
+    <script src="/scripts/locomotive-scroll.min.js"></script>
+    <script>
+        const locomotiveScroll = new LocomotiveScroll({
+            el: document.querySelector('[data-scroll-container]'),
+            smooth: true,
+            direction: "vertical",
+            // tablet: {
+            //     smooth: true,
+            //     direction: 'vertical'
+            // },
+            // smartphone: {
+            //     smooth: true,
+            //     direction: 'vertical'
+            // }
+        });
+    </script>
+
+    <script src="scripts/languageSwitch.js"></script>
+    <script src="scripts/pagesManager.js"></script>
+    <script src="scripts/canvasHomeScript.js"></script>
+    <script src="scripts/animations.js"></script>
+
+    
+</body>
+</html>
